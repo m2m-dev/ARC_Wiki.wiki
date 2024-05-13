@@ -14,48 +14,85 @@
 
 ### 2. Setup enviroment
 
-> * Setup Node js
+> * Download & install [Laragon](https://laragon.org/download/index.html)
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup1.png|alt=setup]]
+> * Upgrade to [PHP 8.2](https://windows.php.net/downloads/releases/php-8.2.17-nts-Win32-vs16-x64.zip)
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup2.png|alt=setup]]
+> * Download php-8.2.17-nts-Win32-vs16-x64.zip
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup3.png|alt=setup]]
+> * Extract to D:\laragon\bin\php
 
-> * Version check using _node -v_
+> * Select version PHP 8.2 on Laragon settings
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup4.png|alt=setup]]
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup11.png|alt=setup]]
 
-> * Setup Visual studio code 
+> * Install [composer](https://getcomposer.org/download/) for local
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup5.png|alt=setup]]
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup12.png|alt=setup]]
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup6.png|alt=setup]]
+> * Git clone [repository](https://github.com/arc-eco0000/dev-arpscloud-m2m-backend)
 
-> * Git clone [repository](https://github.com/arc-eco0000/dev-arpscloud-m2m-frontend)
+> * git checkout develop
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup7.png|alt=setup]]
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup13.png|alt=setup]]
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup8.png|alt=setup]]
+> * Install vendor/ package dependence with composer
 
-> * Run command in terminal
+> * **composer install --ignore-platform-req=ext-zip**
 
-> > i. npm install
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup14.png|alt=setup]]
 
-> > iii. npm run build
+> * **npm install**
 
-> > iii. npm run dev
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup15.png|alt=setup]]
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup9.png|alt=setup]]
+> * **npm run build**
 
-### 3. Test
-> i. Open http://localhost:3000
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup16.png|alt=setup]]
 
-> ii. Login
+### 3. Config source + database
 
-> > * User : mmtest@gmail.com
+> * create file .env for local with command line
 
-> > * Password : 123456
+> * **cp .env.example .env**
 
-> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup10.png|alt=setup]]
+> * **php artisan key:generate**
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup17.png|alt=setup]]
+
+> * Editor file .env
+
+> * Config url domain & databases
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup18.png|alt=setup]]
+
+> * Import database
+
+> * Download file laravel-backend.sql & unzip
+
+> * **mysql --host=127.0.0.1 -uroot -p mysql < laravel-backend-27.sql**
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup19.png|alt=setup]]
+
+> * Import DB completed
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup20.png|alt=setup]]
+
+> * Run migration laravel main db
+
+> * **php artisan migrate**
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup21.png|alt=setup]]
+
+> * **php artisan db:seed**
+
+> > [[https://github.com/m2m-dev/ARC_Wiki/blob/main/wiki%20image/setup22.png|alt=setup]]
+
+> * Clear cache & generation api documents
+
+> * **php artisan optimize:clear && php artisan l5-swagger:generate**
+
+> * Restart Laragon
+
+
 
