@@ -1,4 +1,3 @@
-# ARC の wiki へようこそ!
 ## 1. 営業日報
 
 > ### 1.1. [出発報告](https://dev.arpsm.net/report-sale/departure-report/)
