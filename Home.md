@@ -1,7 +1,6 @@
 # ARCシステム
 
-## 1. [要件定義](https://github.com/m2m-dev/ARC_Wiki/files/15306563/ARC_.1.xlsx)
-
+## 1. [要件定義]
 ## 2. [Functions](https://github.com/m2m-dev/ARC_Wiki/wiki/Functions)
 
 ## 3. [環境構築](https://github.com/m2m-dev/ARC_Wiki/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
