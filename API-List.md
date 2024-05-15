@@ -1,5 +1,7 @@
 ## API List
-### 1. Admin
+</details>
+
+<details><summary>### 1. Admin</summary>
 
 
 > * **GET** /api/v1/admin/ap_css_month **_Get list ap css month._**
@@ -141,8 +143,9 @@
 
 
 > * **POST** /api/v1/admin/edit_staff_order/position **_Update position an staff._**
+</details>
 
-### 2. Master Data
+<details><summary>### 2. Master Data</summary>
 
 
 > * **GET** /api/v1/admin/entry_list_item/master **_Get master carrier for list mphone._**
@@ -236,14 +239,16 @@
 
 > * **GET** /api/v1/staff/departments **_Get departments list._**
 
+</details>
 
-### 3. Auditing Revisions
+<details><summary>### 3. Auditing Revisions</summary>
 
 
 > * **GET** /api/v1/auditing_revisions **_Get history auditing list._**
 
+</details>
 
-### 4. Auth
+<details><summary>### 4. Auth</summary>
 
 
 > * **POST** /api/v1/login **_Log in a user 213._**
@@ -263,8 +268,9 @@
 
 > * **POST** /api/v1/change_password **_Change password a new user with token._**
 
+</details>
 
-### 5. Business Trip
+<details><summary>### 5. Business Trip</summary>
 
 
 > * **GET** /api/v1/business_trip **_Get business trip list (Screen 0)._**
@@ -299,8 +305,9 @@
 
 > * **GET** /api/v1/business_trip/expenses_paid/{approvalId} **_Payment trip expenses paid by approval id list (Screen 3)._**
 
+</details>
 
-### 6. Report Sale Vehicle
+<details><summary>### 6. Report Sale Vehicle</summary>
 
 
 > * **GET** /api/v1/sale/vehicle/report/entry_check/weeks **_Get week list._**
@@ -374,8 +381,9 @@
 > * **GET** /api/v1/sale/vehicle/report/daily_report/check_dep **_Check department._**
 
 > * **GET** /api/v1/sale/vehicle/report/fuel_consumption **_Get fuel consumption information._**
+</details>
 
-### 7. Report Contruct Vehicle
+<details><summary>### 7. Report Contruct Vehicle</summary>
 
 
 > * **GET** /api/v1/constr/vehicle/report/entry_check/weeks
@@ -452,8 +460,9 @@
 > * **DELETE** /api/v1/constr/vehicle/report/daily_report/{vdaily} **_Delete daily report._**
 
 > * **GET** /api/v1/constr/vehicle/report/fuel_consumption **_Get fuel consumption information._**
+</details>
 
-### 8. Construct Report
+<details><summary>### 8. Construct Report</summary>
 
 
 > * **GET** /api/v1/constr/report/construct_negligence **_List construct negligence._**
@@ -519,8 +528,9 @@
 > * **GET** /api/v1/constr/report/schedule_and_daily_report/detail **_Get schedule report detail._**
 
 > * **POST** /api/v1/constr/report/schedule_and_daily_report **_Schedule report._**
+</details>
 
-### 9. Dashboard
+<details><summary>### 9. Dashboard</summary>
 
 
 > * **GET** /api/v1/dashboard/equipment_master **_Get list equipment master._**
@@ -707,8 +717,9 @@
 
 > * **GET** /api/v1/dashboard/password_manager/add_account_detail **_Get information of account of staff._**
 
+</details>
 
-### 10. Dayoff
+<details><summary>### 10. Dayoff</summary>
 
 
 > * **GET** /api/v1/dayoff **_List dayoff._**
@@ -744,13 +755,15 @@
 > * **GET** /api/v1/fixed_overtime **_Get a list of fixed overtime._**
 
 > * **POST** /api/v1/fixed_overtime **_Store a new fixed overtime._**
+</details>
 
-### 11. Holiday
+<details><summary>### 11. Holiday</summary>
 
 
 > * **GET** /api/v1/holiday/public **_List public holiday._**
+</details>
 
-### 12. Infor Menu
+<details><summary>### 12. Infor Menu</summary>
 
 
 > * **GET** /api/v1/infor_menu/const **_Get list const license._**
@@ -934,8 +947,9 @@
 
 > * **DELETE** /api/v1/map/posting/{posting} **_Delete a posting._**
 
+</details>
 
-### 13. Map
+<details><summary>### 13. Map</summary>
 
 
 > * **GET** /api/v1/map/followup **_Get list followup._**
@@ -985,8 +999,9 @@
 
 > * **POST** /api/v1/map/posting/import_xml **_Import data XML to table posting and follow up._**
 
+</details>
 
-### 14. No Code [New]
+<details><summary>### 14. No Code [New]</summary>
 
 
 > * **GET** /api/v1/no_code/app **_Get applications list._**
@@ -1027,14 +1042,16 @@
 
 > * **GET** /api/v1/no_code/app/{app}/view **_Get application views list._**
 
+</details>
 
-### 15. No Code [New][Master Data]
+<details><summary>### 15. No Code [New][Master Data]</summary>
 
 
 > * **GET** /api/v1/no_code/components **_Get master components list._**
 
+</details>
 
-### 16. No Code
+<details><summary>### 16. No Code</summary>
 
 
 > * **GET** /api/v1/no_code_old/column/form **_Get list form._**
@@ -1136,8 +1153,9 @@
 
 > * **GET** /api/v1/no_code_old/table_view/{table}/{recordId}/revisions **_Get list history/ revisions of record._**
 
+</details>
 
-### 17. Sale Const
+<details><summary>### 17. Sale Const</summary>
 
 
 > * **GET** /api/v1/sale/const/calendars/events **_Get events._**
@@ -1233,8 +1251,9 @@
 
 > * **DELETE** /api/v1/sale/const/delete_task **_Delete kouteitask._**
 
+</details>
 
-### 18. Sale Management
+<details><summary>### 18. Sale Management</summary>
 
 
 > * **GET** /api/v1/sale/mgnt/monthly_sales **_Get Sale graph Overall (By Region) of monthly sales._**
@@ -1365,8 +1384,9 @@
 
 > * **POST** /api/v1/sale/mgnt/posting **_Store a new posting record._**
 
+</details>
 
-### 19. Sale Report
+<details><summary>### 19. Sale Report</summary>
 
 
 > * **GET** /api/v1/sale/report/contract **_Get contract reports list._**
@@ -1485,13 +1505,15 @@
 
 > * **DELETE** /api/v1/sale/report/sales_trip/{salesTrip} **_Delete a sales trip record._**
 
+</details>
 
-### 20. Security
+<details><summary>### 20. Security</summary>
 
 
 > * **GET** /api/v1/security/home **_Security portal._**
+</details>
 
-### 21. Vehicle Alarm
+<details><summary>### 21. Vehicle Alarm</summary>
 
 
 > * **GET** /api/v1/vehicle/alarm/inspection/staffs **_Vehicle inspection - Staffs list._**
@@ -1555,13 +1577,15 @@
 
 
 > * **GET** /api/v1/vehicle/alarm/repair/vehicles **_Get list vehicle._**
+</details>
 
-### 22. default
+<details><summary>### 22. default</summary>
 
 
 > * **GET** /api/v1/tenant/check **_Check tenant Status._**
+</details>
 
-### 23. User
+<details><summary>### 23. User</summary>
 
 
 > * **GET** /api/v1/user/two_factor_authentication/setting **_Get current setting 2FA of user._**
@@ -1587,8 +1611,9 @@
 
 > * **GET** /api/v1/user/permissions **_Get the roles and permissions for the authenticated user._**
 
+</details>
 
-### 24. User Management
+<details><summary>### 24. User Management</summary>
 
 
 > * **PUT** /api/v1/user/permissions **_Update user-permission records._**
@@ -1611,8 +1636,9 @@
 
 > * **GET** /api/v1/user_management **_Get list user management._**
 
+</details>
 
-### 25. Equipment
+<details><summary>### 25. Equipment</summary>
 
 
 > * **GET** /api/v1/equipments/name_group **_Get equipment name group._**
@@ -1642,8 +1668,9 @@
 > * **GET** /api/v1/equipment_master/select_list **_Get select list for move location of equipment master._**
 
 > * **POST** /api/v1/equipment_master/{equipmentMaster}/move_location **_Move location._**
+</details>
 
-### 26. Vehicle Schedule Report
+<details><summary>### 26. Vehicle Schedule Report</summary>
 
 
 > * **GET** /api/v1/vehicle_schedule/report/vehicles **_Get vehicles for departure / arrival report._**
