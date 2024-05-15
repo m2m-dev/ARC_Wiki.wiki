@@ -1,5 +1,4 @@
 ## API List
-</details>
 
 <details><summary>### 1. Admin</summary>
 
