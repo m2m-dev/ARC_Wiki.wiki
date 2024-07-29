@@ -25,6 +25,12 @@
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/b1d87d22-f92f-4573-9903-1e715a5a93ab">  
 
+* **Step6**
+: 認証できたら次に各APIを使用し、情報を取得できる。  
+
+![image](https://github.com/user-attachments/assets/fd1edb2c-80a1-49e4-a598-0a04dcad331e)
+  
+
 
 
 
